@@ -8,11 +8,11 @@ At a meeting of Parecco (data visualisation), Institute for Solidarity Economics
 
 # When? 
 
-Help us pick a date. Doodle here: http://doodle.com/poll/krd4qxwhhukzpzba
+16th December 2015
 
 # Where?
 
-We're thinking of hosting this in Oxford, UK. 
+The Old Music Hall, Cowley Road, Oxford.
 
 # How?
 
@@ -33,9 +33,9 @@ Some of the questions we might explore include:
 * What uses could the data have?
 * What is a good process for keeping it up to date and accurate?
 
-# Where next?
+# RSVP
 
-We have already existing resources and organisations we plan to engage with/invite: Coops UK (coop economy) Open Data set, TransforMap, Domains Coop Data? FCA? Companies House?
+RSVP to dan@parecco.co.uk by 14th December. 
 
 # Who?
 
